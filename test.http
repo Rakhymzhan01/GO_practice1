@@ -1,0 +1,33 @@
+GET http://localhost:8080/tasks
+###
+GET http://localhost:8080/tasks
+X-API-KEY: secretKey123
+
+###
+
+POST http://localhost:8080/tasks
+Content-Type: application/json
+X-API-KEY: secretKey123
+
+{
+  "title": "создали задачу234"
+}
+
+###
+GET http://localhost:8080/tasks
+X-API-KEY: secretKey123
+
+###
+
+GET http://localhost:8080/tasks?id=1
+X-API-KEY: secretKey123
+
+###
+
+PATCH http://localhost:8080/tasks?id=1
+Content-Type: application/json
+X-API-KEY: secretKey123
+
+{
+  "done": true
+}
